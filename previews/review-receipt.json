@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 78144,
-    "path": "\\\\?\\C:\\github\\poiesis\\skid-mod-hydrotreat\\dist\\skid-mod-hydrotreat.10d",
+    "path": "skid-mod-hydrotreat/dist/skid-mod-hydrotreat.10d",
     "sha256": "3b825b84f4589798b15de07a99be2b9cd1c6827a160823f584968484fe952546"
   },
   "textures": {
     "asset_key": "outputs/skid-mod-hydrotreat.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\skid-mod-hydrotreat\\dist\\skid-mod-hydrotreat.hmc",
+    "hmc_path": "skid-mod-hydrotreat/dist/skid-mod-hydrotreat.hmc",
     "hmc_sha256": "1ba613a895b110c9fc3cb76bb0ee0517fb9a30b26168027cd50fb7db979ebc2a",
     "requested": 0,
     "resident": 0
