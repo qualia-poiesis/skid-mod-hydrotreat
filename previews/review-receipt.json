@@ -19,7 +19,7 @@
       1.1100000143051147,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 4.8979997634887695,
     "screen_space_ao_available": true,
@@ -60,16 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 70848,
-    "path": "\\/?/<workspace>/poiesis/skid-mod-hydrotreat/dist/skid-mod-hydrotreat.10d",
-    "sha256": "3fe6c3fbee7970b3c1dc87a6e4edef62f93d133e5c50a9a7dc30142e925f1f3b"
+    "bytes": 78144,
+    "path": "\\\\?\\C:\\github\\poiesis\\skid-mod-hydrotreat\\dist\\skid-mod-hydrotreat.10d",
+    "sha256": "3b825b84f4589798b15de07a99be2b9cd1c6827a160823f584968484fe952546"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/skid-mod-hydrotreat.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\skid-mod-hydrotreat\\dist\\skid-mod-hydrotreat.hmc",
+    "hmc_sha256": "1ba613a895b110c9fc3cb76bb0ee0517fb9a30b26168027cd50fb7db979ebc2a",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 246621,
+      "bytes": 687317,
       "camera_distance_applied": 4.8979997634887695,
       "camera_distance_requested": 4.8979997634887695,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "5280d23f2d1c712cd6c674180c05301e0e3ecee219b326a556c216c85e04cb53",
-      "width": 2048
+      "height": 768,
+      "sha256": "eef8a7e83a0bf036b33c4951324d775f187d28aa3872a26de69dc0d66bf28389",
+      "width": 768
     },
     {
-      "bytes": 168768,
+      "bytes": 673718,
       "camera_distance_applied": 4.8979997634887695,
       "camera_distance_requested": 4.8979997634887695,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "94d6ce2f034b7e9584ba216287c7bc3cae8a58b0f617b2dce80bda6383e26138",
-      "width": 2048
+      "height": 768,
+      "sha256": "07dd7ce0eaa215451cc2f77d57d0c73cc200c2a73a66e45a4d0db44cab5ec0cc",
+      "width": 768
     },
     {
-      "bytes": 188697,
+      "bytes": 676410,
       "camera_distance_applied": 4.8979997634887695,
       "camera_distance_requested": 4.8979997634887695,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "7bc8a336e8011d05b786ed41b888f8116ca1e0e123a7091e443f1213229803ce",
-      "width": 2048
+      "height": 768,
+      "sha256": "c4fb4164b4ff6f2dde6086e851a1027db0886880c26a00bd5b0a4c898e01fb5d",
+      "width": 768
     }
   ]
 }
